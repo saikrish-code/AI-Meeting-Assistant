@@ -1,0 +1,213 @@
+[2026-07-15 11:27:08,462] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: C:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-15 11:27:08,463] [INFO] [MainThread] [settings.py:56] - Configuration settings initialized.
+[2026-07-15 11:27:08,464] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: C:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-15 11:27:08,465] [INFO] [MainThread] [db_manager.py:24] - Initializing database at: meetings/test_meetings.db
+[2026-07-15 11:27:08,477] [INFO] [MainThread] [db_manager.py:90] - Database tables initialized successfully.
+[2026-07-15 11:27:18,156] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: C:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-15 11:27:18,157] [INFO] [MainThread] [settings.py:56] - Configuration settings initialized.
+[2026-07-15 11:27:18,157] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: C:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-15 11:27:18,158] [INFO] [MainThread] [db_manager.py:24] - Initializing database at: meetings/test_meetings.db
+[2026-07-15 11:27:18,169] [INFO] [MainThread] [db_manager.py:90] - Database tables initialized successfully.
+[2026-07-15 11:27:18,189] [INFO] [MainThread] [db_manager.py:290] - Deleted meeting test_meeting_2026 from database.
+[2026-07-15 11:27:21,021] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: C:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-15 11:27:21,021] [INFO] [MainThread] [settings.py:56] - Configuration settings initialized.
+[2026-07-15 11:27:59,092] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: C:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-15 11:27:59,095] [INFO] [MainThread] [exporter.py:114] - TXT exported to: C:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\meetings\test_exports\meeting_report.txt
+[2026-07-15 11:27:59,096] [INFO] [MainThread] [exporter.py:159] - Markdown exported to: C:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\meetings\test_exports\meeting_report.md
+[2026-07-15 11:27:59,147] [INFO] [MainThread] [exporter.py:235] - DOCX exported to: C:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\meetings\test_exports\meeting_report.docx
+[2026-07-15 11:28:03,734] [INFO] [MainThread] [exporter.py:66] - Speaker distribution chart saved: C:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\meetings\test_exports\meeting_report_speakers.png
+[2026-07-15 11:28:03,793] [INFO] [MainThread] [exporter.py:414] - PDF exported to: C:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\meetings\test_exports\meeting_report.pdf
+[2026-07-15 11:28:06,822] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: C:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-15 11:28:06,823] [INFO] [MainThread] [settings.py:56] - Configuration settings initialized.
+[2026-07-15 11:28:17,177] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: C:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-15 11:28:17,178] [INFO] [MainThread] [recorder.py:250] - Opening Mic stream. Device: Microsoft Sound Mapper - Input, Channels: 1, Rate: 44100
+[2026-07-15 11:28:18,076] [INFO] [MainThread] [recorder.py:271] - Opening System loopback stream. Device: Microphone Array (AMD Audio Device), Channels: 1, Rate: 48000
+[2026-07-15 11:28:18,120] [INFO] [AudioMixingThread] [recorder.py:153] - Mixing thread started.
+[2026-07-15 11:28:18,120] [INFO] [MainThread] [recorder.py:294] - Recording started successfully. Output WAV will be saved to: C:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\meetings\test_recording.wav
+[2026-07-15 11:28:21,121] [INFO] [MainThread] [recorder.py:316] - Stopping audio recording...
+[2026-07-15 11:28:21,127] [INFO] [AudioMixingThread] [recorder.py:203] - Mixing thread ended.
+[2026-07-15 11:28:21,174] [INFO] [MainThread] [recorder.py:357] - WAV audio saved successfully to C:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\meetings\test_recording.wav. Duration: 3.99s
+[2026-07-15 11:28:25,066] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: C:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-15 11:28:25,066] [INFO] [MainThread] [settings.py:56] - Configuration settings initialized.
+[2026-07-15 11:30:43,710] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: C:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-15 11:30:43,718] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: C:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-15 11:30:43,724] [INFO] [MainThread] [transcriber.py:46] - Loading Whisper model 'tiny' on device 'cpu' (compute_type: int8)...
+[2026-07-15 11:31:02,153] [INFO] [MainThread] [transcriber.py:56] - Whisper model loaded successfully.
+[2026-07-15 11:31:02,153] [INFO] [MainThread] [transcriber.py:171] - Transcribing file offline: C:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\meetings\dummy_vocal_test.wav
+[2026-07-15 11:31:06,485] [INFO] [MainThread] [transcriber.py:186] - Offline transcription complete. Generated 0 segments.
+[2026-07-15 11:31:43,284] [WARNING] [MainThread] [diarizer.py:45] - Could not initialize pyannote.audio: module 'torchaudio' has no attribute 'list_audio_backends'. Diarizer will run in offline fallback mode.
+[2026-07-15 11:31:48,618] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: C:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-15 11:31:48,618] [INFO] [MainThread] [settings.py:56] - Configuration settings initialized.
+[2026-07-15 11:31:50,408] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: C:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-15 11:31:50,441] [INFO] [MainThread] [summarizer.py:20] - OpenAI client initialized successfully.
+[2026-07-15 11:31:50,441] [INFO] [MainThread] [summarizer.py:58] - Requesting live summary from OpenAI...
+[2026-07-15 11:31:52,472] [ERROR] [MainThread] [summarizer.py:92] - OpenAI live summary failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: your_ope************here. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}. Falling back to local summarizer.
+[2026-07-15 11:31:52,472] [INFO] [MainThread] [summarizer.py:169] - Running rule-based offline summary fallback.
+[2026-07-15 11:31:52,474] [INFO] [MainThread] [summarizer.py:118] - Requesting final meeting minutes from OpenAI...
+[2026-07-15 11:31:52,728] [ERROR] [MainThread] [summarizer.py:152] - OpenAI minutes generation failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: your_ope************here. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}. Falling back to local minutes.
+[2026-07-15 11:31:52,728] [INFO] [MainThread] [summarizer.py:169] - Running rule-based offline summary fallback.
+[2026-07-15 11:31:56,610] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: C:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-15 11:31:56,610] [INFO] [MainThread] [settings.py:56] - Configuration settings initialized.
+[2026-07-15 11:31:56,687] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: C:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-15 11:32:12,180] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: C:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-15 11:32:12,180] [INFO] [MainThread] [vector_store.py:38] - Loading SentenceTransformer model 'all-MiniLM-L6-v2'...
+[2026-07-15 11:32:41,604] [INFO] [MainThread] [vector_store.py:40] - SentenceTransformer loaded successfully.
+[2026-07-15 11:32:41,604] [INFO] [MainThread] [vector_store.py:48] - Initializing ChromaDB persistent client at: meetings/test_chroma_db
+[2026-07-15 11:32:46,447] [INFO] [MainThread] [vector_store.py:54] - ChromaDB initialized successfully.
+[2026-07-15 11:32:46,447] [INFO] [MainThread] [vector_store.py:109] - Adding 3 segments for meeting test_meeting_rag to vector store.
+[2026-07-15 11:32:46,526] [INFO] [MainThread] [vector_store.py:134] - Segments successfully stored in ChromaDB.
+[2026-07-15 11:32:46,527] [INFO] [MainThread] [vector_store.py:160] - Searching vector store for 'database optimizations and speed' in meeting test_meeting_rag...
+[2026-07-15 11:32:46,541] [INFO] [MainThread] [vector_store.py:227] - Search complete. Returned 2 matches.
+[2026-07-15 11:32:46,552] [INFO] [MainThread] [chat_engine.py:20] - Chat OpenAI client initialized successfully.
+[2026-07-15 11:32:46,552] [INFO] [MainThread] [vector_store.py:160] - Searching vector store for 'What is the project budget?' in meeting test_meeting_rag...
+[2026-07-15 11:32:46,565] [INFO] [MainThread] [vector_store.py:227] - Search complete. Returned 3 matches.
+[2026-07-15 11:32:46,565] [INFO] [MainThread] [chat_engine.py:53] - Requesting Q&A response from OpenAI...
+[2026-07-15 11:32:47,474] [ERROR] [MainThread] [chat_engine.py:79] - OpenAI Q&A failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: your_ope************here. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}. Falling back to rule-based answering.
+[2026-07-15 11:32:47,475] [INFO] [MainThread] [chat_engine.py:86] - Running offline Q&A fallback engine.
+[2026-07-15 11:32:47,486] [INFO] [MainThread] [vector_store.py:241] - Cleared vectors for meeting: test_meeting_rag
+[2026-07-15 11:33:09,154] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: C:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-15 11:33:09,155] [INFO] [MainThread] [settings.py:56] - Configuration settings initialized.
+[2026-07-15 11:33:09,155] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: C:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-15 11:33:09,155] [INFO] [MainThread] [main.py:18] - Application bootstrap started.
+[2026-07-15 11:33:09,155] [INFO] [MainThread] [main.py:21] - Launching CustomTkinter GUI mainloop...
+[2026-07-15 11:33:09,306] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: C:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-15 11:33:09,769] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: C:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-15 11:33:09,771] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: C:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-15 11:33:15,966] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: C:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-15 11:33:16,577] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: C:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-15 11:33:16,662] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: C:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-15 11:33:16,664] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: C:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-15 11:33:16,665] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: C:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-15 11:33:16,666] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: C:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-15 11:33:16,752] [INFO] [MainThread] [db_manager.py:24] - Initializing database at: C:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\meetings\meetings.db
+[2026-07-15 11:33:16,767] [INFO] [MainThread] [db_manager.py:90] - Database tables initialized successfully.
+[2026-07-15 11:33:16,767] [INFO] [MainThread] [vector_store.py:38] - Loading SentenceTransformer model 'all-MiniLM-L6-v2'...
+[2026-07-15 11:48:00,508] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-15 11:48:00,509] [INFO] [MainThread] [settings.py:56] - Configuration settings initialized.
+[2026-07-15 11:48:00,510] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-15 11:48:00,510] [INFO] [MainThread] [main.py:18] - Application bootstrap started.
+[2026-07-15 11:48:00,510] [INFO] [MainThread] [main.py:21] - Launching CustomTkinter GUI mainloop...
+[2026-07-15 11:48:00,650] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-15 11:48:01,117] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-15 11:48:01,119] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-15 11:48:07,161] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-15 11:48:07,582] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-15 11:48:07,671] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-15 11:48:07,673] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-15 11:48:07,675] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-15 11:48:07,676] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-15 11:48:07,745] [INFO] [MainThread] [db_manager.py:24] - Initializing database at: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\meetings\meetings.db
+[2026-07-15 11:48:07,746] [INFO] [MainThread] [db_manager.py:90] - Database tables initialized successfully.
+[2026-07-15 11:48:07,747] [INFO] [MainThread] [vector_store.py:38] - Loading SentenceTransformer model 'all-MiniLM-L6-v2'...
+[2026-07-16 00:01:17,418] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-16 00:01:17,420] [INFO] [MainThread] [settings.py:56] - Configuration settings initialized.
+[2026-07-16 00:01:17,420] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-16 00:01:17,420] [INFO] [MainThread] [main.py:18] - Application bootstrap started.
+[2026-07-16 00:01:17,421] [INFO] [MainThread] [main.py:21] - Launching CustomTkinter GUI mainloop...
+[2026-07-16 00:01:17,668] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-16 00:01:19,047] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-16 00:01:19,050] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-16 00:01:34,370] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-16 00:01:34,616] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-16 00:01:35,471] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-16 00:01:35,475] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-16 00:01:35,478] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-16 00:01:35,480] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-16 00:01:35,621] [INFO] [MainThread] [db_manager.py:24] - Initializing database at: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\meetings\meetings.db
+[2026-07-16 00:01:35,625] [INFO] [MainThread] [db_manager.py:90] - Database tables initialized successfully.
+[2026-07-16 00:01:35,625] [INFO] [MainThread] [vector_store.py:38] - Loading SentenceTransformer model 'all-MiniLM-L6-v2'...
+[2026-07-16 00:01:41,035] [INFO] [MainThread] [vector_store.py:40] - SentenceTransformer loaded successfully.
+[2026-07-16 00:01:41,035] [INFO] [MainThread] [vector_store.py:48] - Initializing ChromaDB persistent client at: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\meetings\chroma_db
+[2026-07-16 00:01:41,229] [INFO] [MainThread] [vector_store.py:54] - ChromaDB initialized successfully.
+[2026-07-16 00:01:41,238] [INFO] [MainThread] [chat_engine.py:20] - Chat OpenAI client initialized successfully.
+[2026-07-16 00:01:41,891] [WARNING] [MainThread] [diarizer.py:45] - Could not initialize pyannote.audio: module 'torchaudio' has no attribute 'list_audio_backends'. Diarizer will run in offline fallback mode.
+[2026-07-16 00:01:41,899] [INFO] [MainThread] [summarizer.py:20] - OpenAI client initialized successfully.
+[2026-07-16 00:01:59,696] [INFO] [MainThread] [main_window.py:254] - Starting meeting 'Test 1' (meeting_20260716_000159)
+[2026-07-16 00:01:59,697] [INFO] [MainThread] [recorder.py:250] - Opening Mic stream. Device: Microsoft Sound Mapper - Input, Channels: 1, Rate: 44100
+[2026-07-16 00:02:00,356] [INFO] [MainThread] [recorder.py:271] - Opening System loopback stream. Device: Microphone Array (AMD Audio Device), Channels: 1, Rate: 48000
+[2026-07-16 00:02:00,403] [INFO] [AudioMixingThread] [recorder.py:153] - Mixing thread started.
+[2026-07-16 00:02:00,403] [INFO] [MainThread] [recorder.py:294] - Recording started successfully. Output WAV will be saved to: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\meetings\meeting_20260716_000159\audio.wav
+[2026-07-16 00:02:00,404] [INFO] [MainThread] [diarizer.py:221] - Diarizer state reset.
+[2026-07-16 00:02:00,404] [INFO] [MainThread] [transcriber.py:46] - Loading Whisper model 'base' on device 'cpu' (compute_type: int8)...
+[2026-07-16 10:15:30,976] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-16 10:15:30,978] [INFO] [MainThread] [settings.py:56] - Configuration settings initialized.
+[2026-07-16 10:15:30,980] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-16 10:15:30,981] [INFO] [MainThread] [<ipython-input-1-52aaab0981c7>:18] - Application bootstrap started.
+[2026-07-16 10:15:30,982] [INFO] [MainThread] [<ipython-input-1-52aaab0981c7>:21] - Launching CustomTkinter GUI mainloop...
+[2026-07-16 10:15:31,521] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-16 10:15:32,818] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-16 10:15:32,822] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-16 10:15:56,971] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-16 10:15:57,623] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-16 10:15:57,982] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-16 10:15:57,986] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-16 10:15:57,991] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-16 10:15:57,993] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-16 10:15:58,204] [INFO] [MainThread] [db_manager.py:24] - Initializing database at: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\meetings\meetings.db
+[2026-07-16 10:15:58,209] [INFO] [MainThread] [db_manager.py:90] - Database tables initialized successfully.
+[2026-07-16 10:15:58,210] [INFO] [MainThread] [vector_store.py:38] - Loading SentenceTransformer model 'all-MiniLM-L6-v2'...
+[2026-07-16 10:16:03,597] [INFO] [MainThread] [vector_store.py:40] - SentenceTransformer loaded successfully.
+[2026-07-16 10:16:03,598] [INFO] [MainThread] [vector_store.py:48] - Initializing ChromaDB persistent client at: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\meetings\chroma_db
+[2026-07-16 10:16:03,783] [INFO] [MainThread] [vector_store.py:54] - ChromaDB initialized successfully.
+[2026-07-16 10:16:03,791] [INFO] [MainThread] [chat_engine.py:20] - Chat OpenAI client initialized successfully.
+[2026-07-16 10:16:04,657] [WARNING] [MainThread] [diarizer.py:45] - Could not initialize pyannote.audio: module 'torchaudio' has no attribute 'list_audio_backends'. Diarizer will run in offline fallback mode.
+[2026-07-16 10:16:04,665] [INFO] [MainThread] [summarizer.py:20] - OpenAI client initialized successfully.
+[2026-07-16 10:16:18,836] [INFO] [MainThread] [main_window.py:254] - Starting meeting 'abc' (meeting_20260716_101618)
+[2026-07-16 10:16:18,837] [INFO] [MainThread] [recorder.py:250] - Opening Mic stream. Device: Microsoft Sound Mapper - Input, Channels: 1, Rate: 44100
+[2026-07-16 10:16:19,732] [INFO] [MainThread] [recorder.py:271] - Opening System loopback stream. Device: Microphone Array (AMD Audio Device), Channels: 1, Rate: 48000
+[2026-07-16 10:16:19,782] [INFO] [AudioMixingThread] [recorder.py:153] - Mixing thread started.
+[2026-07-16 10:16:19,795] [INFO] [MainThread] [recorder.py:294] - Recording started successfully. Output WAV will be saved to: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\meetings\meeting_20260716_101618\audio.wav
+[2026-07-16 10:16:19,799] [INFO] [MainThread] [diarizer.py:221] - Diarizer state reset.
+[2026-07-16 10:16:19,800] [INFO] [MainThread] [transcriber.py:46] - Loading Whisper model 'base  # options: tiny, base, small, medium, large-v3' on device 'cpu' (compute_type: int8)...
+[2026-07-16 10:16:19,801] [ERROR] [MainThread] [transcriber.py:59] - Failed to load Whisper model: Invalid model size 'base  # options: tiny, base, small, medium, large-v3', expected one of: tiny.en, tiny, base.en, base, small.en, small, medium.en, medium, large-v1, large-v2, large-v3, large, distil-large-v2, distil-medium.en, distil-small.en, distil-large-v3, distil-large-v3.5, large-v3-turbo, turbo
+Traceback (most recent call last):
+  File "c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\app\transcription\transcriber.py", line 50, in load_model
+    self.model = WhisperModel(
+                 ~~~~~~~~~~~~^
+        self.model_size,
+        ^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        download_root=settings.MODELS_DIR
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\venv\Lib\site-packages\faster_whisper\transcribe.py", line 681, in __init__
+    model_path = download_model(
+        model_size_or_path,
+    ...<3 lines>...
+        use_auth_token=use_auth_token,
+    )
+  File "c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\venv\Lib\site-packages\faster_whisper\utils.py", line 86, in download_model
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: Invalid model size 'base  # options: tiny, base, small, medium, large-v3', expected one of: tiny.en, tiny, base.en, base, small.en, small, medium.en, medium, large-v1, large-v2, large-v3, large, distil-large-v2, distil-medium.en, distil-small.en, distil-large-v3, distil-large-v3.5, large-v3-turbo, turbo
+[2026-07-16 10:16:19,808] [ERROR] [MainThread] [main_window.py:269] - Whisper live transcriber failed to boot.
+[2026-07-16 10:16:19,809] [INFO] [MainThread] [recorder.py:316] - Stopping audio recording...
+[2026-07-16 10:16:19,813] [INFO] [AudioMixingThread] [recorder.py:203] - Mixing thread ended.
+[2026-07-16 10:16:19,885] [INFO] [MainThread] [recorder.py:357] - WAV audio saved successfully to c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\meetings\meeting_20260716_101618\audio.wav. Duration: 1.04s
+[2026-07-16 10:17:53,008] [INFO] [MainThread] [<ipython-input-1-52aaab0981c7>:26] - Application shut down cleanly.
+[2026-07-16 10:19:16,319] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-16 10:19:16,320] [INFO] [MainThread] [settings.py:56] - Configuration settings initialized.
+[2026-07-16 10:19:16,321] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-16 10:19:16,321] [INFO] [MainThread] [main.py:18] - Application bootstrap started.
+[2026-07-16 10:19:16,321] [INFO] [MainThread] [main.py:21] - Launching CustomTkinter GUI mainloop...
+[2026-07-16 10:19:16,542] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-16 10:19:17,414] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-16 10:19:17,417] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-16 10:19:32,043] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-16 10:19:32,668] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-16 10:19:32,818] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-16 10:19:32,821] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-16 10:19:32,824] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-16 10:19:32,825] [INFO] [MainThread] [logger.py:43] - Logging initialized successfully. Logs are saved to: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\logs\app.log
+[2026-07-16 10:19:32,924] [INFO] [MainThread] [db_manager.py:24] - Initializing database at: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\meetings\meetings.db
+[2026-07-16 10:19:32,926] [INFO] [MainThread] [db_manager.py:90] - Database tables initialized successfully.
+[2026-07-16 10:19:32,926] [INFO] [MainThread] [vector_store.py:38] - Loading SentenceTransformer model 'all-MiniLM-L6-v2'...
+[2026-07-16 10:19:38,154] [INFO] [MainThread] [vector_store.py:40] - SentenceTransformer loaded successfully.
+[2026-07-16 10:19:38,154] [INFO] [MainThread] [vector_store.py:48] - Initializing ChromaDB persistent client at: c:\Users\Sai Krishna S\Documents\SDE Project\Proj 2\meetings\chroma_db
+[2026-07-16 10:19:38,229] [INFO] [MainThread] [vector_store.py:54] - ChromaDB initialized successfully.
+[2026-07-16 10:19:38,236] [INFO] [MainThread] [chat_engine.py:20] - Chat OpenAI client initialized successfully.
+[2026-07-16 10:19:39,310] [WARNING] [MainThread] [diarizer.py:45] - Could not initialize pyannote.audio: module 'torchaudio' has no attribute 'list_audio_backends'. Diarizer will run in offline fallback mode.
+[2026-07-16 10:19:39,317] [INFO] [MainThread] [summarizer.py:20] - OpenAI client initialized successfully.
+[2026-07-16 10:20:09,817] [INFO] [MainThread] [main.py:26] - Application shut down cleanly.
